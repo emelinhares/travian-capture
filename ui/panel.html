@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Travian Capture</title>
+  <link rel="stylesheet" href="panel.css" />
+</head>
+<body>
+  <div id="header">
+    <span id="title">Travian Capture</span>
+    <span id="count">0 capturas</span>
+  </div>
+
+  <div id="toolbar">
+    <input id="filterInput" type="text" placeholder="Filtrar por controller ou action..." />
+    <button id="btnRefresh">Atualizar</button>
+    <button id="btnExport">Exportar JSON</button>
+    <button id="btnClear">Limpar</button>
+  </div>
+
+  <div id="stats">
+    <span id="statControllers"></span>
+  </div>
+
+  <div id="list"></div>
+
+  <script type="module" src="panel.js"></script>
+</body>
+</html>

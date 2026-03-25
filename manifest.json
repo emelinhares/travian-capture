@@ -1,0 +1,40 @@
+{
+  "manifest_version": 3,
+  "name": "Travian Kingdoms Capture",
+  "version": "1.0.0",
+  "description": "Captura requests da API do Travian Kingdoms e exporta em JSON.",
+
+  "permissions": [
+    "storage",
+    "tabs"
+  ],
+
+  "host_permissions": [
+    "*://*.kingdoms.com/*"
+  ],
+
+  "background": {
+    "service_worker": "background/background.js"
+  },
+
+  "content_scripts": [
+    {
+      "matches": ["*://*.kingdoms.com/*"],
+      "js": ["content/content.js"],
+      "run_at": "document_start",
+      "all_frames": false
+    }
+  ],
+
+  "action": {
+    "default_popup": "ui/panel.html",
+    "default_title": "Travian Capture"
+  },
+
+  "web_accessible_resources": [
+    {
+      "resources": ["inject/inject.js"],
+      "matches": ["*://*.kingdoms.com/*"]
+    }
+  ]
+}
